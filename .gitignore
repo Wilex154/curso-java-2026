@@ -1,0 +1,14 @@
+# Archivos compilados
+*.class
+out/
+bin/
+target/
+
+# Configuración local de IntelliJ (se regenera sola)
+.idea/workspace.xml
+.idea/usage.statistics.xml
+.idea/shelf/
+
+# Sistema operativo
+Thumbs.db
+.DS_Store
