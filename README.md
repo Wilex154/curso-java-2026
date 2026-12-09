@@ -38,16 +38,16 @@ Leyenda: ⬜ pendiente · ✅ hecho
 
 | # | Tema | Min | Estado |
 |---|------|-----|--------|
-| 00 | ¿Merece la pena estudiar Java? | 11 | ⬜ |
-| 01 | Introducción | 26 | ⬜ |
-| 02 | Historia de Java, características y falsos mitos | 35 | ⬜ |
-| 03 | Instalación Java + Eclipse (uso IntelliJ) | 15 | ⬜ |
+| 00 | ¿Merece la pena estudiar Java? | 11 | ✅ |
+| 01 | Introducción | 26 | ✅|
+| 02 | Historia de Java, características y falsos mitos | 35 | ✅ |
+| 03 | Instalación Java + Eclipse (uso IntelliJ) | 15 | ✅|
 
 ### Fundamentos y estructuras básicas del lenguaje (obligatorio)
 
 | # | Tema | Min | Estado |
 |---|------|-----|--------|
-| 04 | Estructuras principales | 29 | ⬜ |
+| 04 | Estructuras principales | 29 | ✅|
 | 05 | Estructuras principales II. Inferencia de tipos | 39 | ⬜ |
 | 06 | Estructuras principales III | 25 | ⬜ |
 | 07 | Operadores en Java | 28 | ⬜ |
