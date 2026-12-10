@@ -48,8 +48,8 @@ Leyenda: ⬜ pendiente · ✅ hecho
 | # | Tema | Min | Estado |
 |---|------|-----|--------|
 | 04 | Estructuras principales | 29 | ✅|
-| 05 | Estructuras principales II. Inferencia de tipos | 39 | ⬜ |
-| 06 | Estructuras principales III | 25 | ⬜ |
+| 05 | Estructuras principales II. Inferencia de tipos | 39 | ✅|
+| 06 | Estructuras principales III | 25 | ✅ |
 | 07 | Operadores en Java | 28 | ⬜ |
 | 08 | Declaración múltiple y constantes | 28 | ⬜ |
 | 09 | Clase Math y API | 33 | ⬜ |

@@ -1,6 +1,6 @@
 package fundamentos.video06;
 
-public class Practica_Codigo {
+public class PracticaCodigo {
     public static void main(String[] args){
 
         //byte edad;

@@ -1,6 +1,6 @@
 package fundamentos.video05;
 
-public class tipos_datos {
+public class TiposDatos {
     //tipos de datos
     int numero = 35;
     Short numero2 = 35;
