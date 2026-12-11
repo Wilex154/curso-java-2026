@@ -1,6 +1,6 @@
 package fundamentos.video07;
 
-public class operadores {
+public class Operadores {
 
 
     //Aritmeticos
@@ -36,6 +36,11 @@ public class operadores {
 
         String nombre="Juan tiene ";
         System.out.println(nombre + edad+" años");
+
+        int a = 5;
+        System.out.println(a++);
+        System.out.println(++a);
+        System.out.println(17 % 5);
     }
 
 }

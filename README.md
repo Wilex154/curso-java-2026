@@ -51,7 +51,7 @@ Leyenda: ⬜ pendiente · ✅ hecho
 | 05 | Estructuras principales II. Inferencia de tipos | 39 | ✅|
 | 06 | Estructuras principales III | 25 | ✅ |
 | 07 | Operadores en Java | 28 | ✅|
-| 08 | Declaración múltiple y constantes | 28 | ⬜ |
+| 08 | Declaración múltiple y constantes | 28 | ✅ |
 | 09 | Clase Math y API | 33 | ⬜ |
 | 10 | Clase Math, Casting y API | 31 | ⬜ |
 | 11 | Clases Math, BigInteger y métodos comunes en Math | 31 | ⬜ |
