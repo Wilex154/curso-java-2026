@@ -54,10 +54,10 @@ Leyenda: ⬜ pendiente · ✅ hecho
 | 08 | Declaración múltiple y constantes | 28 | ✅ |
 | 09 | Clase Math y API | 33 | ✅|
 | 10 | Clase Math, Casting y API | 31 | ✅|
-| 11 | Clases Math, BigInteger y métodos comunes en Math | 31 | ⬜ |
-| 12 | Manipulación de cadenas. Clase String II | 19 | ⬜ |
-| 13 | Acercamiento a la API. Paquetes | 24 | ⬜ |
-| 14 | Entrada/Salida de datos | 25 | ⬜ |
+| 11 | Clases Math, BigInteger y métodos comunes en Math | 31 | ✅|
+| 12 | Manipulación de cadenas. Clase String II | 19 | ✅ |
+| 13 | Acercamiento a la API. Paquetes | 24 | ✅ |
+| 14 | Entrada/Salida de datos | 25 | ✅ |
 | 15 | Entrada/Salida de datos II | 23 | ⬜ |
 | 16 | Condicionales I | 24 | ⬜ |
 | 17 | Condicionales II | 27 | ⬜ |
