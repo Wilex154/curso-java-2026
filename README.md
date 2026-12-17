@@ -60,9 +60,9 @@ Leyenda: ⬜ pendiente · ✅ hecho
 | 14 | Entrada/Salida de datos | 25 | ✅ |
 | 15 | Entrada/Salida de datos II | 23 | ✅ |
 | 16 | Condicionales I | 24 | ✅ |
-| 17 | Condicionales II | 27 | ⬜ |
-| 18 | Bucles I | 19 | ⬜ |
-| 19 | Bucles II | 18 | ⬜ |
+| 17 | Condicionales II | 27 | ✅  |
+| 18 | Bucles I | 19 | ✅  |
+| 19 | Bucles II | 18 | ✅  |
 | 20 | Bucles III | 20 | ⬜ |
 | 21 | Bucles IV | 25 | ⬜ |
 | 22 | Bucles V | 20 | ⬜ |
