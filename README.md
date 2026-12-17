@@ -63,8 +63,8 @@ Leyenda: ⬜ pendiente · ✅ hecho
 | 17 | Condicionales II | 27 | ✅  |
 | 18 | Bucles I | 19 | ✅  |
 | 19 | Bucles II | 18 | ✅  |
-| 20 | Bucles III | 20 | ⬜ |
-| 21 | Bucles IV | 25 | ⬜ |
+| 20 | Bucles III | 20 | ✅  |
+| 21 | Bucles IV | 25 | ✅  |
 | 22 | Bucles V | 20 | ⬜ |
 | 23 | Arrays I. Novedades asociadas al uso de Arrays | 33 | ⬜ |
 | 24 | Arrays II. Bucle for-each | 26 | ⬜ |
